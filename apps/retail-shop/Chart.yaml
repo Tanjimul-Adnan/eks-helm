@@ -24,3 +24,7 @@ dependencies:
     alias: ui
     version: 1.6.3
     repository: file://charts-src/ui
+  - name: cert-manager
+    alias: cert-manager
+    version: v1.16.2
+    repository: https://charts.jetstack.io

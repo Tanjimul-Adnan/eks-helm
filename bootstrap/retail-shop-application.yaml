@@ -13,8 +13,15 @@ spec:
       valueFiles:
         - values.yaml
         - values-dev.yaml
+      parameters:
+        - name: ui.ingress.enabled
+          value: "true"
+        - name: ui.ingress.className
+          value: nginx
+        - name: ui.ingress.hosts[0]
+          value: retail-store.localhost
   destination:
-    server: https://argocd.xcheetah1.dpdns.org
+    server: https://kubernetes.default.svc
     namespace: retail-shop
   syncPolicy:
     automated:

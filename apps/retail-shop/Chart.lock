@@ -14,5 +14,8 @@ dependencies:
 - name: retail-store-sample-ui-chart
   repository: file://charts-src/ui
   version: 1.6.3
-digest: sha256:fa961ec82304c38ec265826178c612c61bb7328bbc2e1caf93e1b22a932c5372
-generated: "2026-10-26T07:36:42.299168175Z"
+- name: cert-manager
+  repository: https://charts.jetstack.io
+  version: v1.16.2
+digest: sha256:b9c22a104246b729cd6e0b4910623c7a4f6946ffeccaceecea5032390311a49f
+generated: "2026-11-09T01:43:10.174401+06:00"
